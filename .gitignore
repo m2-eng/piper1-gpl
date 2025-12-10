@@ -19,5 +19,6 @@ _skbuild/
 src/piper/train/vits/monotonic_align/core.c
 *.so
 
+*.onnx
 lightning_logs/
 training/
